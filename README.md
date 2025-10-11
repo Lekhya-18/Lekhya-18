@@ -1,4 +1,4 @@
-# 👋 Hey there! I'm Lekhya P
+# 👋 Hey there! I'm Lekhya 
 
 ✨ A 2nd-year **CSE student at ANITS, Visakhapatnam**.  
 💻 Passionate about **DSA, C Programming, Java Development**, and building practical projects.  
@@ -52,6 +52,3 @@
 > “Consistency beats perfection. Keep building, keep learning.” 🚀
 
 ---
-
-## 📊 GitHub Stats
-![Lekhya's GitHub stats](https://github-readme-stats.vercel.app/api?username=Lekhya-18&show_icons=true&theme=radical)
