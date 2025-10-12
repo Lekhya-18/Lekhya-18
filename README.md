@@ -1,8 +1,7 @@
-# 👋 Hey there! I'm Lekhya P
+# 👋 Hey there! I'm Lekhya 
 
-✨ A 2nd-year **CSE student at ANITS, Visakhapatnam**.  
-💻 Passionate about **DSA, C Programming, Java Development**, and building practical projects.  
-🙏 Learning daily by God's grace and leveling up my coding skills.
+✨ A 2nd-year **CSE student at ANITS**.  
+💻 Passionate about **AI & DataScience,DSA,Java,Python Development**, and building practical projects.  
 
 ---
 
@@ -24,7 +23,7 @@
 - Working with **Linked Lists, Stack, Queue, Sorting & Searching, Trees, Graphs**  
 - Merging two linked lists in C
 
-### 2. [Scientific Calculator (C)](https://github.com/Lekhya-18/Scientific-Calculator)  
+### 2. [Scientific Calculator (Py)](https://github.com/Lekhya-18/Scientific-Calculator)  
 - Console-based **calculator** with functions like sin, cos, log, power etc...
 
 ### 3. [GuessCraft - Number Guessing Game (Java)](https://github.com/Lekhya-18/GuessCraft-NumberGuessingGame)  
@@ -32,15 +31,6 @@
 
 ### 4. [Java Quiz Application (Java)](https://github.com/Lekhya-18/Java-Quiz-Application)  
 - CLI-based quiz app with **topic-wise MCQs on Java, Python, and C++**
-
----
-
-## 📚 Currently Learning
-- Advanced DSA (Trees, Graphs, Heaps)  
-- GitHub Workflows & Best Practices  
-- Operating Systems & Computer Networks  
-- Full-stack web development  
-
 ---
 
 ## 🌐 Connect With Me
@@ -52,6 +42,3 @@
 > “Consistency beats perfection. Keep building, keep learning.” 🚀
 
 ---
-
-## 📊 GitHub Stats
-![Lekhya's GitHub stats](https://github-readme-stats.vercel.app/api?username=Lekhya-18&show_icons=true&theme=radical)
