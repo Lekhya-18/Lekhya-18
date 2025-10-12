@@ -21,7 +21,6 @@
 
 ### 1. [DSA & Merge Lists (C)](https://github.com/Lekhya-18/DSA_Codes)
 - Working with **Linked Lists, Stack, Queue, Sorting & Searching, Trees, Graphs**  
-- Merging two linked lists in C
 
 ### 2. [Scientific Calculator (Py)](https://github.com/Lekhya-18/Scientific-Calculator)  
 - Console-based **calculator** with functions like sin, cos, log, power etc...
