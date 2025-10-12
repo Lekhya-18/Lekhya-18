@@ -1,4 +1,4 @@
-# 👋 Hey there! I'm Lekhya 
+#  Hey there! I'm Lekhya 
 
 ✨ A 2nd-year **CSE student at ANITS**.  
 💻 Passionate about **AI & DataScience,DSA,Java,Python Development**, and building practical projects.  
