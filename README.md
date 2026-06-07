@@ -1,19 +1,16 @@
-#  Hey there! I'm Lekhya 
+# Hi 👋, I'm Lekhya
 
-✨ A 2nd-year **CSE student at ANITS**.  
-💻 Passionate about **AI & DataScience,DSA,Java,Python Development**, and building practical projects.  
+🎓 3rd Year B.Tech CSE Student
 
----
+💻 Building Full Stack Projects
+🤖 Exploring AI & ML
+☁️ Learning Cloud & Modern Technologies
 
-## 🛠️ Skills
+### Current Focus
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+* Building real-world projects
+* Improving problem-solving skills
+* Learning and growing every day
 
 ---
 
@@ -38,6 +35,6 @@
 
 ---
 
-> “Consistency beats perfection. Keep building, keep learning.” 🚀
+⭐ Consistency • Learning • Growth 🚀
 
 ---
