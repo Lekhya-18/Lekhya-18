@@ -15,7 +15,8 @@
 ---
 
 ## 🌐 Connect With Me
-- [LinkedIn](linkedin.com/in/lekhya-pitta-103274345)  
+
+- [LinkedIn](https://www.linkedin.com/in/lekhya-p-103274345)  
 - Email: lekhyapitta@gmail.com 
 
 ---
