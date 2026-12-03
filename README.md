@@ -1,4 +1,4 @@
-# Hi 👋, I'm Lekhya
+# Hi, I'm Lekhya
 
 🎓 3rd Year B.Tech CSE Student
 
